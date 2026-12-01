@@ -47,3 +47,10 @@ Read-only joined public `projects` to `project_media` for every published Mumbai
 - Recheck Embassy Citadel individual project page so cached 316 -> latest 278.
 - Continue official issuer and promoter real estate launches and verify exact current numbered flat legal carpet/complete price/phase/media rights. Do not turn broad marketing headlines, RERA unit counts or developer logos into invented saleable inventory.
 - When sourcing imagery for 13 published projects, find exact phase-specific images with documented reuse permission rather than copy from unrelated phases/projects.
+
+
+## Final same-day production follow-up
+- Direct browser after first Embassy database update returned HTTP200 cache HIT ETag `phbk4q5zzn1t9g`; publicly visible description showed **278 residences** from December 1 issuer filing, but also included an *historical comparison* naming old 316 count. For customer clarity, a second database DML update **removed the historical 316 reference from the public description only**, while keeping the old 316 comparison in internal `data_quality_flags` and project audit. SQL verification shows the DB description now contains **278 residences** and no **316 residences**, published project remains active and one old ₹14Cr indicative unit unchanged. A Firecrawl page scrape before the second ISR refresh still showed intermediate cached copy with both counts; it must not be declared fully cache-verified until subsequent live HTML omits 316.
+- Monte South direct production HTML HTTP200 cache HIT already includes all seven RERA registrations and unchanged ₹3.71Cr starting sample.
+- Avhad Homestead private URL returns expected HTTP404.
+- 1 Dec production sitemap returns **683** public /projects/ URLs, total published project count **683**.
