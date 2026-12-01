@@ -46,7 +46,7 @@ This cycle made three useful, verifiable prepublication changes: (1) corrected l
 ## 6. Final current-turn SQL and production verification
 - Total projects **1,909**; existing published **683**, private **1,226**. Published Mumbai/MMR **487** and private Mumbai/MMR **1,142**.
 - Active quoted published Mumbai/MMR inventory **1,631**; active inventory on private Mumbai/MMR **zero**; published Mumbai/MMR with zero active stock **18**; missing approved hero **13**.
-- **Three project_sources audit notes**, **one** new inactive legal developer identity, **two** private project records enriched, **one** new inactive first-party Trident photo research candidate. No projects newly created, none activated or deactivated, and **no new sale-price rows**.
+- **Three project_sources audit notes**, **one** new inactive legal developer identity, **three** private project records enriched, **one** new inactive first-party Trident photo research candidate. No projects newly created, none activated or deactivated, and **no new sale-price rows**.
 - Production verification direct HTTP checks: private Godrej Reserve Wing2 `/projects/godrej-reserve-wing-2-kandivali-east` **404**; private Trident `/projects/h-rishabraj-trident` **404**; private Sankalp Meadows `/projects/sankalp-meadows-nadhal-khalapur` **404**, as expected.
 - Public sitemap `https://www.way2paisa.in/sitemap.xml` returned HTTP200 with **683** `/projects/` URLs; public Mumbai property search HTTP200. No GoDaddy deploy, no developer email, no unauthorised public photo.
 
