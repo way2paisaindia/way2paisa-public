@@ -43,15 +43,21 @@ No current numbered apartment, floor, phase-specific allocation or full all-incl
 
 Older historical, unsourced and superseded quote rows were not reactivated or overwritten. No project media, hero image, developer logo, floor-plan file or phase mapping was changed.
 
-## Public-page verification and outstanding cache issue
+## Public-page verification
 
-The production project route was fetched twice after the database update (with distinct cache-busting query strings); both HTTP 200 responses still showed the previous page version:
-- Title: “Mahindra Marina64 Malad West | Price on Request”
-- Starting Price: “Price on request”
-- Configurations: “2 BHK | 3 BHK”
-- Inventory snapshot: empty
+The first post-update reads returned the previous cached page. A direct HTTP header check identified `x-nextjs-cache: STALE` with `cache-control: s-maxage=300`; this matched the 300-second route and Supabase fetch revalidation settings in `app/projects/[slug]/page.js`.
 
-GitHub source `app/projects/[slug]/page.js` declares route revalidation at 300 seconds and Supabase fetch revalidation at 300 seconds. This is consistent with a cached route/data response, but the cause was not independently proven. The database changes are verified; **the customer-facing page is not yet confirmed refreshed**. No production deploy, GoDaddy restart or hosting change was performed.
+The route then regenerated. Two subsequent direct requests returned HTTP 200 with `x-nextjs-cache: HIT`, and a fresh page scrape confirmed:
+- Title: “Mahindra Marina64 Malad West | 2 & 3 BHK from ₹2.89 Cr+”
+- Starting Price: **₹2.89 Cr+**
+- Configurations: **2 BHK | 3 BHK L | 3 BHK R**
+- Carpet area summary: **734.42–991.58 sq.ft.**
+- Inventory rows:
+  - 2 BHK | 734.42 sq.ft. | ₹2.89 Cr | Confirm Availability
+  - 3 BHK L | 991.58 sq.ft. | ₹3.99 Cr | Confirm Availability
+  - 3 BHK R | 933.12 sq.ft. | ₹3.99 Cr | Confirm Availability
+
+The production page is now confirmed refreshed. No code change, production deploy, GoDaddy restart or hosting change was required or performed.
 
 ## Buyer-facing caution
 
