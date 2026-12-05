@@ -253,3 +253,90 @@ A fresh browser-rendered check was made against the public production site after
 - The Akala Hotels and Residences project detail route returned a fully rendered project page with the published Dubai project facts, inventory snapshot and page metadata.
 
 This confirms the earlier search-index snapshot showing zero Dubai results was stale: the live browser-rendered page currently returns 196. Public project exposure remains exactly 683 URLs; the 18 staged entries stay private by their database flags and are not included in sitemap output.
+
+
+## Third autonomous intake — 5 December 2026
+
+A third discovery pass added **four additional private records**: three MahaRERA commercial projects in Mumbai and one identity-only Aldar watchlist entry in Dubai. This is a separate intake from the prior two batches.
+
+### Mumbai additions
+
+| Project | Locality | MahaRERA | Registry-derived facts and restrictions |
+| --- | --- | --- | --- |
+| Amelia | Khar / Bandra | PC1180002602238 | Registered 9 Oct 2026; legal promoter Pittie Antariksh GRL Private Limited; MahaRERA identifies Commercial project type, signed certificate, one named wing and 7 untyped units. Registry-derived summary shows 10 floors, while marketing pages claim 17. No current office/retail allocation, unit-area schedule or price verified. |
+| Vraj Premiere | Andheri West / Ambivali | PC1180002602219 | Registered 9 Oct 2026; promoter Vraj BVG Infrasheltors LLP; Commercial project type; 21 registered units, CTS 844/15/A, 2,226 sq.m. land and 173 parking spaces in filing summaries. MahaRERA-derived material shows 7 floors/one wing; some indexes say two buildings and marketing claims 17 floors. No allocation or current saleable quote confirmed. The project microsite expressly states it is managed by a marketing partner and is not the official website. |
+| Kush Icon | Malad West | PC1180002602227 | Registered 9 Oct 2026; promoter Kush Realcon LLP; Commercial project type; 29 registered units, CTS 600 and 600/1–24, 852 sq.m. land, 1,035 sq.m. sanctioned built-up area and 26 parking spaces. Registry-derived summaries differ on building/floor presentation: four sanctioned floors in the annexure, with some pages referring to 23 proposed floors. No current saleable unit allocation or pricing confirmed. Some broker-facing descriptions call it residential; the statutory classification is retained as Commercial. |
+
+**Classification control:** The number of units filed in a commercial MahaRERA project does not establish current free-sale units, and it does not establish an office/shop mix. No inventory rows have been created for any of these three projects.
+
+### Dubai watchlist addition
+
+| Project | Developer | Official evidence | Private status |
+| --- | --- | --- | --- |
+| The Grounds by Aldar | Aldar Properties PJSC | Dedicated Aldar project page: https://www.aldar.com/properties/en/thegrounds | Aldar's page displayed only “Page Coming Soon”. Exact district, asset type, phase/DLD registration, unit mix, sales status, prices and handover are not stated on the page reviewed. This is an identity-only watchlist record, not a bookable listing. |
+
+### Additional candidates reviewed but not added
+
+- **Element by IMAN, Dubai Science Park:** IMAN Developers' official 28 Nov 2026 announcement states that all 158 residences sold within one hour of opening sales. It is not staged as a current residential sale opportunity; retail-unit availability was not confirmed. Official source: https://www.imandevelopers.com/media-centers/element-by-iman-in-dubai-science-park-sells-out-in-one-hour
+- **Tilal Binghatti:** already exists in the catalogue under DLD Project 4471; another duplicate was not created.
+- **Lodha Elise, Namo Whispering Bliss, Oberoi Oceanic and Emaar's Albero, Baystar by Vida, Altan and other current launches** were already represented by existing records.
+- **DGS Sheetal Kamdhenu:** not added as a distinct project because the cited registration number maps to existing DGS Sheetal Sky (Gurudarshan), not to a new separate registration for Kamdhenu.
+- **The Grounds:** not populated with villa, townhouse, unit, location or price information from broker/social posts; only the official Aldar placeholder was used.
+
+### Database snapshot after the third intake
+
+All four new project records have `active=false` and `verified=false`; no price, carpet-area or hero-image fields were populated. All four have **zero inventory rows**. Source rows: Amelia 5, Vraj Premiere 5, Kush Icon 4, The Grounds 1.
+
+| Measure | Current count |
+| --- | ---: |
+| Total project records | **1,956** |
+| Published / active projects | **683** |
+| Private projects | **1,273** |
+| Mumbai market — active | 368 |
+| Mumbai market — private | 806 |
+| MMR market — active | 119 |
+| MMR market — private | 362 |
+| Mumbai + MMR combined — active | **487** |
+| Mumbai + MMR combined — private | **1,168** |
+| Dubai market — active | 196 |
+| Dubai market — private | 94 |
+
+The combined Mumbai+MMR totals include two distinct database market labels; they should not be confused with the `market='MMR'` subset alone.
+
+### Source register for the third intake
+
+**Amelia**
+- MahaRERA public record: https://maharerait.maharashtra.gov.in/public/project/view/66227
+- Deedo MahaRERA-derived register: https://deedo.in/mumbai-suburban/bandra/amelia/
+- Pittie Group corporate site: https://pittiegroup.com/
+- Independent commercial project profile: https://www.mumbaipropertyexchange.com/project/amelia-khar-west/34015
+- Additional project profile and recorded height discrepancy: https://www.realestatemumbai.com/amelia-khar-west-project-34015
+
+**Vraj Premiere**
+- Deedo MahaRERA-derived register: https://deedo.in/mumbai-suburban/ambivali/vraj-premiere/
+- AskRERA public filing summary: https://askrera.com/projects/vraj-premiere-pc1180002602219/
+- Horizon registry mirror: https://gethorizon.in/projects/vraj-premiere-ambivali-andheri-q26sbpdc
+- Vraj Premiere marketing microsite, disclosing that it is not the official website: https://vrajpremiere.com/
+- Additional project listing: https://www.nobrokerage.com/project/details/vraj-premiere-andheriwest-7545
+
+**Kush Icon**
+- Deedo MahaRERA-derived register: https://deedo.in/mumbai-suburban/malad/kush-icon/
+- AskRERA public filing summary: https://askrera.com/projects/kush-icon-pc1180002602227/
+- Horizon registry mirror: https://gethorizon.in/projects/kush-icon-malad-borivali-1f0s9wd7
+- CityAir public MahaRERA extract: https://cityair.in/kush-icon-malad-mumbai-suburban-rera-project.html
+- Independent registration page: https://www.mumbaipropertyexchange.com/maharera-project/kush-icon/PC1180002602227
+
+**The Grounds**
+- Aldar official placeholder page: https://www.aldar.com/properties/en/thegrounds
+
+### Live production QA — after the third intake
+
+A fresh live browser check was performed after staging these records. No deployment or production content change was made.
+
+- Sitemap title reports **693 total URLs**, including **683 project URLs**.
+- All four new slugs are absent from the live sitemap.
+- The four new project detail routes return HTTP 404, as expected for inactive/private records.
+- Live `/properties?market=Mumbai` reports **487 projects found**.
+- Live `/properties?market=Dubai` reports **196 projects found**.
+
+The public catalogue remains at 683 project routes. None of the four new entries was exposed or published, and no existing published project or inventory row was changed.
