@@ -167,3 +167,75 @@ The 3 additional active MMR inventory rows compared with the previous baseline a
 - **Bay Estate:** verify DLD/Mashrooi project reference, phase inventory and costs, plot/home sizes and official completion details.
 - **Palm Springs by Nakheel:** await the next official release, its unit allocation, price list, size schedule and DLD phase record. The initial 977-home tranche remains sold out.
 
+
+
+## Second autonomous intake — 5 December 2026
+
+A further **nine distinct project records** were added to Supabase as private research entries: **seven Mumbai projects and two Dubai projects**. This is a separate intake from the nine records listed above.
+
+### Second intake — Mumbai
+
+| Project | Location | Registration / identity | Private review note |
+| --- | --- | --- | --- |
+| Om Ashirwad CHSL Redeveloped (Ivara) | Eksar / Borivali West | MahaRERA PR1180002602748 | Filing summary reports 27 units including 20 rehab units; any free-sale allocation is unconfirmed. A source filing-update date predates the stated registration date, so progress/sales metrics are not relied upon. |
+| Meridian by Laxmi Leela | Goregaon West / Pahadi Goregaon | MahaRERA PR1180002602711 | Filing summaries report 79 units and SRA context; wing/building descriptions conflict. No configuration or saleable schedule copied. |
+| Sadhana Divine | Malad South / Malad West | MahaRERA PM1180002602693 | Mixed-use registration; summaries report 51 total units and 26 rehab units. A deviation in the allotment-letter format is reported; free-sale split remains unverified. |
+| Jade Courtyard | Sion West | MahaRERA PR1170002602276 | Filing summaries report 103 units and 56 rehab units; sources differ on building/wing count. |
+| Vishnu Meridian | Matunga East / Ward F-North | MahaRERA PR1170002602382 | Filing summaries report 22 units, including 9 rehab and 1 reserved; the remaining units are not assumed to be open-market stock. |
+| Privia Navkar | Namdev Kholi Marg, PIN 400022 | MahaRERA PR1170002602100 | One building appears in the certificate index; no unit schedule was confirmed. Source locality descriptions conflict between Sion East and Vidhyavihar West. |
+| The New Pragati CHS Ltd | Dadar West | MahaRERA PR1170002602489 | Filing summaries report one 12-floor building and 24 homes. No external-sale allocation was verified for this CHS redevelopment. |
+
+### Second intake — Dubai
+
+| Project | Location | Identity / source | Private review note |
+| --- | --- | --- | --- |
+| Maravea Residences | Dubai Islands | Enzo Developers official project page; secondary DLD index reports Project 4189 | Official developer pages identify 63 residences, eight residential floors and Q4 2028 as a target handover. EOIs are stated to be open. DLD Project 4189 is retained as a secondary-index reference pending direct DLD confirmation; no unit prices, unit areas or current allocated inventory entered. |
+| Nad Al Sheba Gardens Phase 12 | Nad Al Sheba Gardens | Meraas official Phase 12 page and brochure | Meraas identifies Phase 12 as the final phase of the master development. No phase-level DLD reference, current villa allocation, price list, plot/built-up schedule or handover date was verified. This is a distinct phase from Phase 7 already staged above. |
+
+### Database controls and current snapshot after the second intake
+
+All nine records were checked after insertion. Each has `active=false`, `verified=false`, `launch_stage=private_research_hold`, blank price fields, blank carpet-area fields, no hero image and zero inventory rows. Every entry has at least two project-source records; Maravea has three. No existing published project or inventory row was changed, no external party was contacted and no site deployment was performed.
+
+| Measure | Current count |
+| --- | ---: |
+| Total project records | **1,952** |
+| Published / active projects | **683** |
+| Private projects | **1,269** |
+| Mumbai market — active | 368 |
+| Mumbai market — private | 803 |
+| MMR market — active | 119 |
+| MMR market — private | 362 |
+| Mumbai + MMR combined — active | **487** |
+| Mumbai + MMR combined — private | **1,165** |
+| Dubai market — active | 196 |
+| Dubai market — private | 93 |
+
+The database uses both `Mumbai` and `MMR` as market labels. The combined Mumbai+MMR figures above sum those two labels; they should not be mistaken for the `market='MMR'` subset alone.
+
+### Candidates deliberately not added in this intake
+
+- Truearth ICON and Prime Icon: the reviewed registration summaries identify mixed-use / zero-residential-unit or no unit-schedule conditions; no residential unit listing was created.
+- Supreme Boulevard Chembur Wing C: already exists as a private, separate RERA phase record; no duplicate was created.
+- Element by Iman: launch and sold-out reports conflict; no current availability or exact regulatory identity was verified.
+- ELEV14: the developer page's MahaRERA number field was blank in the reviewed material; no statutory registration was confirmed.
+- The Grounds by Aldar and Chavelle by Imtiaz: official coming-soon / teaser material was found, but exact project registration, phase-level sales details and sufficiently clear public location/stock were not established.
+
+### Source register for this second intake
+
+**Dubai**
+- Maravea official developer page: https://maravea.enzodevelopers.com/
+- Enzo official projects catalogue: https://enzodevelopers.com/projects/
+- DLD-index cross-check (secondary only): https://dubairealestateiq.com/project/maravea-residences
+- Meraas Phase 12 official page: https://nasg.meraas.com/
+- Meraas Phase 12 brochure: https://meraas.com/sites/default/files/2026-11/Nad%20Al%20Sheba%20Gardens%20Phase12%20Brochure.pdf
+
+**Mumbai**
+- Om Ashirwad (Ivara): https://reragenie.com/p/om-ashirwad-chsl-redeveloped-ivara-indian-cdoqm56x/ and https://nestasure.in/preview/PR1180002602748
+- Meridian by Laxmi Leela: https://askrera.com/projects/meridian-by-laxmi-leela-pr1180002602711/ and https://www.rerainspector.com/projects/68087/PR1180002602711
+- Sadhana Divine: https://reragenie.com/p/sadhana-divine-malad-azlgswpk/ and https://askrera.com/projects/sadhana-divine-pm1180002602693/
+- Jade Courtyard: https://askrera.com/projects/jade-courtyard-pr1170002602276/ and https://deedo.in/mumbai-city/sion/jade-courtyard/
+- Vishnu Meridian: https://askrera.com/projects/vishnu-meridian-pr1170002602382/ and https://deedo.in/mumbai-city/ward-fnorth/vishnu-meridian/
+- Privia Navkar: https://deedo.in/mumbai-city/sion-east/privia-navkar/ and https://gharkundli.com/projects/168874
+- The New Pragati CHS Ltd: https://deedo.in/mumbai-city/ward-gnorth/the-new-pragati-chs-ltd/ and https://gharkundli.com/projects/242502
+
+The 683 active-project count did not change with this intake. The public Mumbai+MMR property-results page continues to report 487 projects; these nine private records were not promoted into the published catalogue.
