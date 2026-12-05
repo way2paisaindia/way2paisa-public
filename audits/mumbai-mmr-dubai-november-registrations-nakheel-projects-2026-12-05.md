@@ -10,7 +10,7 @@ Nine distinct project records were added to Supabase as **private research entri
 | --- | ---: |
 | Total project records | **1,943** |
 | Published projects | **683** |
-| Private projects | **1,257** |
+| Private projects | **1,260** |
 | Published MMR | 487 |
 | Private MMR | 1,158 |
 | Published Dubai | 196 |
