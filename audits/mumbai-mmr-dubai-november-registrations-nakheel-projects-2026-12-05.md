@@ -239,3 +239,17 @@ The database uses both `Mumbai` and `MMR` as market labels. The combined Mumbai+
 - The New Pragati CHS Ltd: https://deedo.in/mumbai-city/ward-gnorth/the-new-pragati-chs-ltd/ and https://gharkundli.com/projects/242502
 
 The 683 active-project count did not change with this intake. The public Mumbai+MMR property-results page continues to report 487 projects; these nine private records were not promoted into the published catalogue.
+
+
+## Live production QA — 5 December 2026
+
+A fresh browser-rendered check was made against the public production site after the second intake. No deployment or site content change was made.
+
+- Sitemap title reports **693 total URLs** (10 static/guide routes plus **683 project routes**).
+- The exact live sitemap text contains **683 `/projects/` URLs**.
+- All **18 newly staged project slugs** from the two 5 December intakes are absent from the live sitemap.
+- Live `/properties?market=Mumbai` renders **487 projects found** and displays the public catalogue.
+- Live `/properties?market=Dubai` renders **196 projects found** and displays the public Dubai catalogue.
+- The Akala Hotels and Residences project detail route returned a fully rendered project page with the published Dubai project facts, inventory snapshot and page metadata.
+
+This confirms the earlier search-index snapshot showing zero Dubai results was stale: the live browser-rendered page currently returns 196. Public project exposure remains exactly 683 URLs; the 18 staged entries stay private by their database flags and are not included in sitemap output.
