@@ -475,3 +475,16 @@ The next work should be a conversion pass on already-staged Mumbai/MMR projects�
 5. Only then set `verified=true` and `active=true`, and verify the live detail page, catalogue count and sitemap.
 
 No developer emails, enquiries, contact forms, deployment or hosting changes were made. The public catalogue remains at **683 project URLs** until a project clears all release gates.
+
+
+### Publication conversion check — Sunteck Belvedere Park (5 Dec 2026)
+
+This was selected as a high-priority conversion candidate because its private record already contains four inactive research price rows and a first-party launch page. The developer's live page and official brochure were fetched again.
+
+- Sunteck's official project page confirms MahaRERA **PR1331012602464**, 2 and 3 BHK deck residences, two 50-storey towers, a site address near Miragaon Metro Station and the legal promoter Amenity Buildcon Pvt Ltd.
+- The official brochure says the project is being developed phase-wise and expressly states that images, plans, amenities, elevations, specifications, footages and dimensions are for representation purposes only. It does **not** provide registered carpet areas, a dated cost sheet, a current saleable-unit list or a possession date.
+- The brochure also labels at least one visual “AI generated image used for representation purposes only”; these renders are not treated as genuine project photographs or approved Way2Paisa promotional assets.
+- The four price/area pairs previously found in a third-party guide remain inactive research only. They are not promoted to public prices or active inventory because they are not attributable to a specific numbered promoter-sale unit and are not supported by a dated promoter-issued cost sheet.
+- Result: **not cleared for publication**. The next missing items are the phase-specific registered carpet schedule, numbered current promoter allocation, signed dated cost sheet, official possession basis, exact map pin and licensed non-AI project media.
+
+This candidate review did not alter the database, any inventory status, published listing, site or deployment.
