@@ -61,14 +61,14 @@ The 3 additional active MMR inventory rows compared with the previous baseline a
 
 ## Dubai additions
 
-### 4. Palm Central Private Residences — Frond D, Palm Jebel Ali
+### 4. Palm Central Private Residences — Palm Jebel Ali
 
 - UUID: `05274228-d044-4849-af8a-64adb69259d5`
-- Slug: `palm-central-private-residences-frond-d-palm-jebel-ali`
+- Slug: `palm-central-private-residences-palm-jebel-ali`
 - Developer: Nakheel (new developer master record; official website https://www.nakheel.com/)
 - Official project page: https://www.nakheel.com/en/new-launches/palm-central-private-residences
 - Official Nakheel announcement, 24 Nov 2026: https://www.nakheel.com/en/media-centre/press-releases/news-detail/2026/11/24/nakheel-adds-216-waterfront-apartments-to-palm-central-on-palm-jebel-ali
-- The 24 Nov announcement states 216 new homes across three stepped buildings overlooking the Cove waterway between Fronds C and D. It identifies the phase mix as 1–5BR apartments, 4BR duplex townhouses and 5BR penthouses. It notes 212 homes announced in Oct 2025 and 222 in Jun 2026, bringing the total announced to 650.
+- The 24 Nov announcement states 216 new homes across three stepped buildings overlooking the Cove waterway between Fronds C and D. Nakheel's official project name is Palm Central Private Residences; Frond D is not used as a formal project/phase name. It identifies the phase mix as 1–5BR apartments, 4BR duplex townhouses and 5BR penthouses. It notes 212 homes announced in Oct 2025 and 222 in Jun 2026, bringing the total announced to 650.
 - No project-specific DLD/Mashrooi number was directly verified; no secondary number is stored as a RERA value. Exact release-specific unit availability, unit areas, price list and completion date were not found in the official material reviewed.
 - Price and active inventory rows: **0**. Hero image: null. Active/published: false.
 
@@ -163,7 +163,7 @@ The 3 additional active MMR inventory rows compared with the previous baseline a
 - **53 Palatial Tower:** confirm current named sale units, exact flat/phase/floor and signed price sheet; verify latest RERA completion and image reuse rights.
 - **Aventus Avyukta:** reconcile Mahim vs Matunga West classification from certificate/plot, obtain full sanctioned unit/carpet schedule, developer-side current stock/price and authorized media.
 - **One Marine Drive:** retrieve and review the official MahaRERA certificate/project page and annexures; confirm exact address, residential unit type, areas, free-sale allocations, dated pricing and project material.
-- **Palm Central Frond D:** validate DLD/Mashrooi registered project/phase reference, current allocated units, dated cost sheet, unit areas and authorized media.
+- **Palm Central:** validate DLD/Mashrooi registered project/phase reference, current allocated units, dated cost sheet, unit areas and authorized media.
 - **Bay Estate:** verify DLD/Mashrooi project reference, phase inventory and costs, plot/home sizes and official completion details.
 - **Palm Springs by Nakheel:** await the next official release, its unit allocation, price list, size schedule and DLD phase record. The initial 977-home tranche remains sold out.
 
