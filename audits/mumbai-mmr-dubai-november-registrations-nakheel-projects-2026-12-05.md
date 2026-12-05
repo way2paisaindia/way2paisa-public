@@ -2,19 +2,19 @@
 
 ## Summary
 
-Six distinct project records were added to Supabase as **private research entries only**: three in Mumbai/MMR and three in Dubai. None was published. All six have no active inventory rows, no price values, and no project hero image. The three Dubai registrations/phase identifiers were not populated in `rera_number` because a direct official DLD/Mashrooi project identifier was not established in this pass.
+Nine distinct project records were added to Supabase as **private research entries only**: five in Mumbai/MMR and four in Dubai. None was published. All nine have no active inventory rows, no price values, and no project hero image. Dubai DLD/Mashrooi project/phase identifiers were not populated in `rera_number` because direct official project-level verification was not completed in this pass.
 
 ### Database snapshot after intake
 
 | Measure | Count |
 | --- | ---: |
-| Total project records | **1,940** |
+| Total project records | **1,943** |
 | Published projects | **683** |
 | Private projects | **1,257** |
 | Published MMR | 487 |
-| Private MMR | 1,156 |
+| Private MMR | 1,158 |
 | Published Dubai | 196 |
-| Private Dubai | 90 |
+| Private Dubai | 91 |
 | Active published MMR inventory rows | 1,633 |
 
 The 3 additional active MMR inventory rows compared with the previous baseline are the Marina64 2 BHK / 3 BHK L / 3 BHK R configuration rows added in the separate 4 Dec 2026 correction. This intake did not change any active/published project or inventory.
@@ -95,6 +95,52 @@ The 3 additional active MMR inventory rows compared with the previous baseline a
 - This is retained solely as a private future-release pipeline entry. It is **not** presented as currently available stock and is distinct from Shapoorji Pallonji Joyville Palm Springs in Virar.
 - Price and active inventory rows: **0**. Hero image: null. Active/published: false.
 
+### 7. Mayfair Aarambh — Dadar West / Mahim
+
+- UUID: `c0da99b9-e411-4ef9-bca4-98132d42b9a6`
+- Slug: `mayfair-aarambh-dadar-west`
+- Promoter named in the registry-derived record: Mayfair Housing
+- MahaRERA: `PR1170002602154`
+- Registry-derived page: https://deedo.in/mumbai-city/mahim/mayfair-aarambh/
+- Official MahaRERA page linked from the registry record: https://maharerait.maharashtra.gov.in/public/project/view/67399
+- Registry-derived record reports registration 5 Oct 2026, declared completion 31 Dec 2032, one main building, 11 floors and 52 total registered units; no extension on record as of 5 Dec 2026.
+- A separate project marketing microsite, https://mayfairaarambhdadarwest.com/, advertises 1/2/3 BHK, 15 floors, areas and prices, but the domain is not Mayfair Housing's corporate domain and an operator/authorized partner disclosure was not established. Its advertised pricing and configurations were **not** copied into the record. Its locality label Dadar West differs from the registry route's Mahim classification; certificate/address reconciliation remains pending.
+- Mayfair Housing's official corporate site, https://www.mayfairhousing.com/, was checked; its visible ongoing-project list did not include Aarambh during this pass. This is a source-quality caveat, not a conclusion that the RERA record is invalid.
+- Price, carpet area, configurations and active inventory rows: **0**. Hero image: null. Active/published: false.
+
+### 8. Casadel — Worli
+
+- UUID: `7c0c0948-34d9-4b3a-83b7-4421b53898e1`
+- Slug: `casadel-adishakti-associates-worli`
+- Promoter: Adishakti Associates (new developer master record)
+- MahaRERA: `PR1170002602564`
+- Registry-derived page: https://deedo.in/mumbai-city/worli/casadel/
+- Official MahaRERA page linked by registry extract: https://maharerait.maharashtra.gov.in/public/project/view/64948
+- Registry-derived record reports registration 29 Oct 2026, declared completion 31 Dec 2029, village Worli and CTS 207/208 (part). One secondary directory reports 10 units across two buildings, while other property portals describe differing building/unit configurations; the full statutory annexure has not been read.
+- A promoter-owned project website was not found in this pass. Third-party listings mentioning 3 BHK or 2,829 sq.ft. were not treated as verified inventory.
+- Price, configuration, carpet area and active inventory rows: **0**. Hero image: null. Active/published: false.
+
+## Further Dubai addition
+
+### 9. Nad Al Sheba Gardens Phase 7 — Dubai
+
+- UUID: `9823eb1a-c7c4-4a20-bb67-43a71403988c`
+- Slug: `nad-al-sheba-gardens-phase-7`
+- Developer: Meraas (existing developer master)
+- Official Meraas announcement, 24 Sep 2026: https://meraas.com/en/latest-post/news/meraas-awards-aed-1-billion-contract-phase-7-nad-al-sheba-gardens
+- Official master-development page: https://meraas.com/en/master-development/nad-al-sheba-gardens
+- Meraas announced a nearly AED 1 billion construction contract for 272 homes: 130 villas (4–7 bedrooms) and 142 three-bedroom townhouses. The release said construction had commenced onsite and anticipated completion in Q2 2028. This is an overall construction programme, not an individual-unit handover guarantee or DLD-verified completion date.
+- No project/phase DLD/Mashrooi ID, current released units, dated prices, unit areas or image-reuse permission were confirmed. No RERA/DLD number or inventory was stored.
+- Price and active inventory rows: **0**. Hero image: null. Active/published: false.
+
+## Existing project enrichment / no-duplicate findings
+
+- **Solaya** is already represented by a canonical private umbrella record (`meraas-solaya`) and a duplicate placeholder already quarantined. Meraas/BGRE's 16 Nov 2026 official release (https://meraas.com/en/latest-post/news/meraas-and-bgre-launch-new-phase-solaya-beachfront-residences-jumeirah-1) announces another collection in the 234-home, nine-building, 40-acre community: 2–5BR Classic residences, 4BR Signature duplexes with private gardens/pools and a penthouse. The release does not state the new phase's exact unit count or DLD phase ID. Source provenance was added to the canonical record; no duplicate was created and the umbrella remains private pending phase split.
+- **Avasa — Stable Evershine / ESTO**, Kandivali East, MahaRERA `PR1180002601627`, already exists as a private record. Its official/marketing project site https://www.avasaveda.co.in/avasa was found; no duplicate was created.
+- The newly discovered MMR records **Amrut Greens**, **Gami Telon**, **The Lakefront Residences**, **Evershine Palazzo** and several late-2026 launch/phase names were already present as private records. They were not duplicated.
+- Emaar's 2026 AED 200bn Dubai masterplan announcement still does not state a formal masterplan/project name in the official public summary; no speculative placeholder was created.
+- Other Dubai launch references reviewed were either already represented (for example, Solaya, The Arts District by Binghatti, Lilac at DAMAC Hills) or lacked a distinct project/phase identifier.
+
 ## Existing record reconciliation
 
 - Suraj Nova already existed as a private Mumbai record under RERA `PR1170002602806`; no duplicate was created. Its developer-controlled page now shows current 1/2 BHK plans and G+21 details, but the footer repeats legacy Suraj Vitalis wording and a different MahaRERA number `P51900031447`. The existing record retains `PR1170002602806`, supported by the 21 Nov 2026 issuer launch disclosure. The stale footer mismatch was added to internal source notes and data-quality flags.
@@ -103,13 +149,13 @@ The 3 additional active MMR inventory rows compared with the previous baseline a
 
 ## Publication and production checks
 
-- All six new project records: `active=false`, `verified=false`.
-- All six: no current active inventory rows.
-- All six: price fields null and hero image null.
+- All nine new project records: `active=false`, `verified=false`.
+- All nine: no current active inventory rows.
+- All nine: price fields null and hero image null.
 - No images copied or reused.
-- All six new customer project routes return **HTTP 404**.
+- All nine new customer project routes return **HTTP 404**.
 - Fresh full production sitemap XML returned HTTP 200 with 693 total `<loc>` entries and **683 project URLs**.
-- Exact set comparison: **683 active project slugs matched 683 project URLs**, with zero missing or extra slugs. None of the six new slugs appears in the sitemap.
+- Exact set comparison: **683 active project slugs matched 683 project URLs**, with zero missing or extra slugs. None of the nine new slugs appears in the sitemap.
 - No existing project or price was overwritten; no developer emails or enquiries were sent; no GoDaddy/hosting changes or production deployment were performed.
 
 ## Outstanding gates before any future publication
