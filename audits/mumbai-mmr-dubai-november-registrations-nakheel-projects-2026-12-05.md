@@ -340,3 +340,97 @@ A fresh live browser check was performed after staging these records. No deploym
 - Live `/properties?market=Dubai` reports **196 projects found**.
 
 The public catalogue remains at 683 project routes. None of the four new entries was exposed or published, and no existing published project or inventory row was changed.
+
+
+## Fourth autonomous intake — 5 December 2026
+
+A fourth discovery pass added **11 distinct project records** as private research entries: **three Mumbai**, **four MMR**, and **four Dubai**. A total of **31 source rows** were attached. No new records were published.
+
+### Mumbai additions
+
+| Project | MahaRERA | Registry-derived identity | Private review note |
+| --- | --- | --- | --- |
+| Adityaraj Celeste — Mulund | PM1180002602662 | Promoter Adityaraj Mayur LLP; residential/redevelopment | Filing summaries differ: AskRERA reports 215 units (including 56 rehab and 108 reserved), while GharKundli reports 202 homes. The discrepancy is flagged. No current promoter sale allocation or dated price sheet verified. |
+| Padmara 102 — Oshiwara / Andheri West | PM1180002602594 | Promoter Parshwa Padmavati Projects Private Limited; mixed-use redevelopment | Filing summary reports 288 units across two wings, 84 rehabilitation and 14 reserved. The November filing snapshot shows no bookings, but this is not proof of today's available stock. No unit allocation or price list verified. |
+| Hariko Complex — Kanheri / Borivali | PM1180002602593 | Promoter Hariko Properties LLP; mixed-use / SRA redevelopment | Filing-derived summaries report 373 units across four wings and 68 rehabilitation units; another filing analysis identifies 44 landowner-share units outside promoter sale. Inventory totals differ between sources and remain flagged. No present sale allocation verified. |
+
+### MMR additions
+
+| Project | MahaRERA | Location | Private review note |
+| --- | --- | --- | --- |
+| Admire Nirvana | PR1270002602703 | Plot 231, Sector 10, Kharghar | Filing summary reports 56 residential units in one building, including 23 landowner-share units. No current promoter allocation or price list verified. |
+| Bhagwati Avenoir | PR1270002602687 | Plot 2, Sector 19A, Kharghar | Filing summaries report 166 residential units in one building. A November 2026 no-booking snapshot is not treated as current available inventory. |
+| Haware Rise | PC1330002602700 | Plot D-205, Turbhe MIDC | Commercial project. Filing summaries report 245 units in one wing and a 32-floor structure within a 34-floor proposal. No current office-size schedule, sale allocation or price list verified. |
+| Vertis Skye | PM1270002602722 | Plot 135, Sector 26, Ulwe Pushpak Node | Mixed-use project. AskRERA reports 92 units while GharKundli reports 80 homes; the discrepancy and the saleable residential/commercial mix remain unresolved. |
+
+### Dubai additions
+
+| Project | Identity | First-party / registry notes | Private review note |
+| --- | --- | --- | --- |
+| Lyra at Ghaf Woods | Majid Al Futtaim launch; DLD Project No. 4520 reported by a DLD-derived index | Developer's 12 Nov 2026 release describes 348 one- and two-bedroom apartments. The DLD-derived index reports Project 4520 and 348 units, while another index says it could not find the project in the DLD register as at 3 Dec 2026. | DLD identity conflict must be reconciled. No current unit allocation, price, area schedule or licensed imagery verified. |
+| East Residence 2 at Serenia District | Palma Development tower, Jumeirah Islands | Official Palma page and masterplan identify East Residence 2 as a distinct tower; developer floor-plan booklet exists. | No independently confirmed DLD project ID, current release, price, bookable allocation or handover date. Kept as an identity-only private watchlist entry. |
+| East Residence 3 at Serenia District | Palma Development tower, Jumeirah Islands | Official Palma masterplan and factsheet identify East Residence 3 as a separate tower from East Residence 2. | No independently confirmed DLD project ID, current release, price, bookable allocation or handover date. Kept as an identity-only private watchlist entry. |
+| The St. Regis Residences at Dubai Islands | Avenew Development; DLD Project No. 4570 reported by a DLD-derived registry | Avenew's official project page/factsheet describes 248 residences. A DLD-derived register reports 253 total units (249 residential plus 4 retail), a 19 Oct 2026 completion date and 0% progress at an inspection on 16 Nov 2026. | Unit-count and already-past completion-date anomaly unresolved. Not published; no price, availability, handover claim or licensed media used. The project is by Avenew under a brand licence, not by the hospitality brand owner. |
+
+### Duplicate control and candidates not added
+
+- **DLF The Westpark Phase-1B** was found already staged under MahaRERA PR1181012602591; no duplicate was created. Its current sale allocation, Phase-1B floor plans and licensed Phase-1B images remain outstanding.
+- Existing staged entries including 36th Avenue, 32 Vakratunda Vedanta, Mayfair Hari Om, Veena Sky Park, and The Grounds by Aldar were not duplicated.
+- Ranade Cottage, Tropical One, H. Rishabraj Evergreen and Nirvaana Greens were reviewed as newly registered names but not added in this pass: current saleable identity/allocations and first-party project details were not sufficiently resolved for this intake.
+- New Gokul Co-operative Housing Society, Hira Apartment CHS and several other Vasai/Palghar registrations were not added because the reviewed evidence did not establish distinct open-market sale inventory.
+- East Residence 2 and 3 are staged as separate developer-named towers, not as independently RERA-verified sale launches.
+
+### Database snapshot after the fourth intake
+
+All 11 new records were checked after insertion. Each has active=false, verified=false, featured=false, and launch_stage=private_research_hold. All price fields, carpet-area fields and hero image fields are null. Every new record has **zero inventory rows**. Each has two or three source rows. New developer/location master records created for this intake are inactive to avoid exposing unreviewed masters in customer-facing filters.
+
+| Measure | Current count |
+| --- | ---: |
+| Total project records | **1,967** |
+| Published / active projects | **683** |
+| Private projects | **1,284** |
+| Mumbai market — active | 368 |
+| Mumbai market — private | 809 |
+| MMR market — active | 119 |
+| MMR market — private | 366 |
+| Mumbai + MMR combined — active | **487** |
+| Mumbai + MMR combined — private | **1,175** |
+| Dubai market — active | 196 |
+| Dubai market — private | 98 |
+
+The combined Mumbai + MMR figures sum the separate Mumbai and MMR labels in the database. They should not be confused with the MMR-only subset.
+
+### Source register for the fourth intake
+
+**Mumbai**
+- Adityaraj Celeste — MahaRERA: https://maharerait.maharashtra.gov.in/public/project/view/67809 ; AskRERA: https://askrera.com/projects/adityaraj-celeste-pm1180002602662/ ; GharKundli cross-check: https://gharkundli.com/projects/241294
+- Padmara 102 — MahaRERA: https://maharerait.maharashtra.gov.in/public/project/view/66573 ; AskRERA: https://askrera.com/projects/padmara-102-pm1180002602594/ ; independent project filing cross-check: https://www.mumbaipropertyexchange.com/maharera-project/padmara-102/PM1180002602594
+- Hariko Complex — MahaRERA: https://maharerait.maharashtra.gov.in/public/project/view/62261 ; AskRERA: https://askrera.com/projects/hariko-complex-pm1180002602593/ ; ReraGenie filing analysis: https://reragenie.com/p/hariko-complex-borivali-5hcz1j8s/
+
+**MMR**
+- Admire Nirvana — MahaRERA: https://maharerait.maharashtra.gov.in/public/project/view/67891 ; AskRERA: https://askrera.com/projects/admire-nirvana-pr1270002602703/
+- Bhagwati Avenoir — MahaRERA: https://maharerait.maharashtra.gov.in/public/project/view/66959 ; AskRERA: https://askrera.com/projects/bhagwati-avenoir-pr1270002602687/ ; filing snapshot: https://quietlist.in/mumbai/bhagwati-avenoir
+- Haware Rise — MahaRERA: https://maharerait.maharashtra.gov.in/public/project/view/67828 ; AskRERA: https://askrera.com/projects/haware-rise-pc1330002602700/ ; filing snapshot: https://quietlist.in/mumbai/haware-rise
+- Vertis Skye — MahaRERA: https://maharerait.maharashtra.gov.in/public/project/view/67387 ; AskRERA: https://askrera.com/projects/vertis-skye-pm1270002602722/ ; independent count cross-check: https://gharkundli.com/projects/247910
+
+**Dubai**
+- Lyra at Ghaf Woods — Majid Al Futtaim official announcement: https://www.majidalfuttaim.com/en/media-centre/press-releases/detail/2026/11/majid-alfuttaim-expands-ghaf-woods-residential-offering-with-launch-of-lyra ; DLD-derived record: https://datadxb.com/data/project/lyra
+- East Residence 2 — Palma official project page: https://palmaholding.com/east-residence-2-serenia-district/ ; official masterplan: https://palmaholding.com/east-residences-serenia-district/ ; official floor-plan booklet: https://palmaholding.com/wp-content/uploads/2026/01/1.-East-Residence-2-Floorplan-Booklet.pdf
+- East Residence 3 — Palma official masterplan: https://palmaholding.com/east-residences-serenia-district/ ; official factsheet: https://palmaholding.com/wp-content/uploads/2026/01/East-Residence-3-Fact-Sheet.pdf
+- The St. Regis Residences at Dubai Islands — Avenew official page: https://avenewdevelopment.ae/projects/the-st-regis-residences-at-dubai-islands/ ; official factsheet: https://avenewdevelopment.ae/static/projects/stregis/documents/SRR-Dubai-Islands-Factsheet_v2.pdf ; DLD-derived cross-check: https://datadubai.ae/projects/the-st-regis-residences/
+
+### Live production QA — after the fourth intake
+
+A fresh live browser check was performed after staging these records. No deployment or production content change was made.
+
+- Sitemap title remains **693 total URLs**, including **683 project URLs**.
+- All **11 new slugs** are absent from the public sitemap.
+- All **11 new project detail routes** return **HTTP 404**, as expected for inactive/private records.
+- Live /properties?market=Mumbai returns **487 projects found**; the same combined Mumbai/MMR catalogue is returned on the market=MMR route.
+- Live /properties?market=Dubai returns **196 projects found**.
+- Published total remains **683**; no existing published project, price or inventory row was changed.
+- No image was copied, no developer email/enquiry was sent, and no hosting change or production deployment was performed.
+
+## Outstanding release gates
+
+No record in this intake is cleared for public publication. For each project, obtain a dated promoter-issued and legally attributable sale allocation, exact numbered sale units, carpet/usable area, complete current cost sheet, approved possession/completion basis and proof that project imagery can be used by Way2Paisa. Resolve the unit-count conflicts for Adityaraj Celeste, Vertis Skye and The St. Regis Residences, and the Dubai DLD status/completion discrepancies for Lyra and The St. Regis, before changing any public-facing project claims.
