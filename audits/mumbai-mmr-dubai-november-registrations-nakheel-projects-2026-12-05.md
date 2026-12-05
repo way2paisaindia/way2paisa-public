@@ -1,0 +1,123 @@
+# Mumbai/MMR and Dubai new-project intake — 5 December 2026
+
+## Summary
+
+Six distinct project records were added to Supabase as **private research entries only**: three in Mumbai/MMR and three in Dubai. None was published. All six have no active inventory rows, no price values, and no project hero image. The three Dubai registrations/phase identifiers were not populated in `rera_number` because a direct official DLD/Mashrooi project identifier was not established in this pass.
+
+### Database snapshot after intake
+
+| Measure | Count |
+| --- | ---: |
+| Total project records | **1,940** |
+| Published projects | **683** |
+| Private projects | **1,257** |
+| Published MMR | 487 |
+| Private MMR | 1,156 |
+| Published Dubai | 196 |
+| Private Dubai | 90 |
+| Active published MMR inventory rows | 1,633 |
+
+The 3 additional active MMR inventory rows compared with the previous baseline are the Marina64 2 BHK / 3 BHK L / 3 BHK R configuration rows added in the separate 4 Dec 2026 correction. This intake did not change any active/published project or inventory.
+
+## Mumbai/MMR additions
+
+### 1. 53 Palatial Tower — Byculla East
+
+- UUID: `0e62470a-2148-4e4b-abd6-e314e8824e86`
+- Slug: `53-palatial-tower-by-romell-byculla-east`
+- Promoter/developer master: Romell Group (legal promoter on secondary registry index: Romell Real Estate Private Limited)
+- MahaRERA: `PR1170002602661`
+- Project page: https://www.romellgroup.com/53-palatial-tower/
+- Official page confirms G+21, Byculla East address, 2 BHK RERA carpet plans of 742 and 758 sq.ft., 3 BHK RERA carpet 1,113 sq.ft., and price on request.
+- A secondary MahaRERA-derived project directory reports a 31 Dec 2030 declared completion and 20 total homes. These values remain secondary until the certificate annexure and current extension history are reviewed.
+- No named current available flat, phase/unit allocation, dated cost sheet or authorized Way2Paisa photo-reuse permission verified.
+- Price and active inventory rows: **0**. Hero image: null. Active/published: false.
+
+### 2. Aventus Avyukta — Matunga West / Mahim
+
+- UUID: `569a9354-680b-437f-9e6e-24cce924dafc`
+- Slug: `aventus-avyukta-matunga-west`
+- Legal promoter: Aventus Ace Developers LLP
+- MahaRERA: `PR1170002602660`
+- Channel-partner statutory disclosure: https://aventusavyukta.com/disclaimer.html
+- Project information page: https://aventusavyukta.com/aventus-avyukta-project.html
+- The website expressly says it is an ANAROCK-operated channel-partner/information portal, not the developer's own website. It identifies Aventus Ace Developers LLP as promoter and gives the MahaRERA number.
+- The channel-partner page markets a G+27 tower, 98 residences, five podium parking levels and 30+ amenities. Those details are retained as partner-marketing claims pending certificate annexure confirmation; no apartment configurations/areas were promoted into inventory.
+- A MahaRERA-derived register reports registration 6 Nov 2026 and declared completion 31 Dec 2032. Its village classification is Mahim, while the channel-partner address calls the location Matunga West. The DB record uses the exact site address and Matunga West locality, and the discrepancy is flagged for statutory boundary verification.
+- No current free-sale unit allocation, carpet schedule, dated promoter price sheet or Way2Paisa media-reuse permission verified.
+- Price and active inventory rows: **0**. Hero image: null. Active/published: false.
+
+### 3. One Marine Drive — Mumbai City
+
+- UUID: `018a394f-fc98-4610-ac65-24d569ed35de`
+- Slug: `one-marine-drive-mumbai-city`
+- Promoter: HOABL Impactum Land Private Limited (existing developer master record)
+- MahaRERA: `PR1170002602745`
+- MahaRERA public project page linked from registry extract: https://maharerait.maharashtra.gov.in/public/project/view/67668
+- Registry-derived research page: https://deedo.in/mumbai-city/mumbai-city-mumbai-city/one-marine-drive/
+- The registry-derived summary reports registration 12 Nov 2026, declared completion 31 Dec 2032, one main building of 20 floors and 21 total units. It reports no matched registered deeds; that absence is not proof of unsold stock.
+- The official MahaRERA project page/annexure could not be retrieved and read in this pass. Therefore the exact street address, unit mix, carpet area, current free-sale allocation, price and detailed construction/approval status remain unknown. The record is a limited statutory-intake placeholder, not a customer listing.
+- Price and active inventory rows: **0**. Hero image: null. Active/published: false.
+
+## Dubai additions
+
+### 4. Palm Central Private Residences — Frond D, Palm Jebel Ali
+
+- UUID: `05274228-d044-4849-af8a-64adb69259d5`
+- Slug: `palm-central-private-residences-frond-d-palm-jebel-ali`
+- Developer: Nakheel (new developer master record; official website https://www.nakheel.com/)
+- Official project page: https://www.nakheel.com/en/new-launches/palm-central-private-residences
+- Official Nakheel announcement, 24 Nov 2026: https://www.nakheel.com/en/media-centre/press-releases/news-detail/2026/11/24/nakheel-adds-216-waterfront-apartments-to-palm-central-on-palm-jebel-ali
+- The 24 Nov announcement states 216 new homes across three stepped buildings overlooking the Cove waterway between Fronds C and D. It identifies the phase mix as 1–5BR apartments, 4BR duplex townhouses and 5BR penthouses. It notes 212 homes announced in Oct 2025 and 222 in Jun 2026, bringing the total announced to 650.
+- No project-specific DLD/Mashrooi number was directly verified; no secondary number is stored as a RERA value. Exact release-specific unit availability, unit areas, price list and completion date were not found in the official material reviewed.
+- Price and active inventory rows: **0**. Hero image: null. Active/published: false.
+
+### 5. Bay Estate — Dubai Islands
+
+- UUID: `4b954647-dbe1-45d1-9ab6-72b52648d898`
+- Slug: `bay-estate-nakheel-dubai-islands`
+- Developer: Nakheel
+- Official project page: https://www.nakheel.com/en/new-launches/bay-estate
+- Official Nakheel announcement, 5 Oct 2026: https://www.nakheel.com/en/media-centre/press-releases/news-detail/2026/10/05/nakheel-unveils-bay-estate-a-new-gated-waterfront-community-at-dubai-islands
+- The developer states the launch comprises approximately 360 three- and four-bedroom homes plus beachfront and waterfront plots. The residential collection includes garden villas, attached villas and townhouses across three named collections: Cala, Verda and Agora. The wider masterplan is stated as 653,709 sq.m., with about 2.4 km of beachfront and 6.5 km of waterfront.
+- No direct DLD/Mashrooi project identifier, release-specific home/plot allocation, dated price list, area schedule or completion date was confirmed. RERA field remains null.
+- Price and active inventory rows: **0**. Hero image: null. Active/published: false.
+
+### 6. Palm Springs by Nakheel — Dubai South
+
+- UUID: `d7d31c82-7024-4822-92d6-71eea826e481`
+- Slug: `palm-springs-by-nakheel-dubai-south`
+- Developer: Nakheel
+- Official project page: https://www.nakheel.com/en/new-launches/palm-springs
+- First villas/townhouses announcement, 18 Nov 2026: https://www.nakheel.com/en/media-centre/press-releases/news-detail/2026/11/18/nakheel-unveils-first-villas-and-townhouses-at-palm-springs
+- Dubai Holding announcement, 22 Nov 2026: https://www.dubaiholding.com/en/media-hub/press-releases/palm-springs-launch-records-aed-5-5-billion-in-sales-amid-strong-demand-for-family-homes
+- Official developer and parent-group sources describe 3–4BR townhouses and 4–5BR villas. Dubai Holding reports all **977 homes in the initial release sold**, with AED5.5bn sales value. It states that further phases are planned and booking for the next release is expected soon, but does not specify the date or unit allocation.
+- This is retained solely as a private future-release pipeline entry. It is **not** presented as currently available stock and is distinct from Shapoorji Pallonji Joyville Palm Springs in Virar.
+- Price and active inventory rows: **0**. Hero image: null. Active/published: false.
+
+## Existing record reconciliation
+
+- Suraj Nova already existed as a private Mumbai record under RERA `PR1170002602806`; no duplicate was created. Its developer-controlled page now shows current 1/2 BHK plans and G+21 details, but the footer repeats legacy Suraj Vitalis wording and a different MahaRERA number `P51900031447`. The existing record retains `PR1170002602806`, supported by the 21 Nov 2026 issuer launch disclosure. The stale footer mismatch was added to internal source notes and data-quality flags.
+- Existing late-2026 private MMR candidates such as 32 Vakratunda Vedanta, 36th Avenue, Mayfair Hari Om, Veena Sky Park and Supreme Boulevard Wing C were not duplicated.
+- Existing Shapoorji Joyville Palm Springs in Virar is separate from Palm Springs by Nakheel in Dubai.
+
+## Publication and production checks
+
+- All six new project records: `active=false`, `verified=false`.
+- All six: no current active inventory rows.
+- All six: price fields null and hero image null.
+- No images copied or reused.
+- All six new customer project routes return **HTTP 404**.
+- Fresh full production sitemap XML returned HTTP 200 with 693 total `<loc>` entries and **683 project URLs**.
+- Exact set comparison: **683 active project slugs matched 683 project URLs**, with zero missing or extra slugs. None of the six new slugs appears in the sitemap.
+- No existing project or price was overwritten; no developer emails or enquiries were sent; no GoDaddy/hosting changes or production deployment were performed.
+
+## Outstanding gates before any future publication
+
+- **53 Palatial Tower:** confirm current named sale units, exact flat/phase/floor and signed price sheet; verify latest RERA completion and image reuse rights.
+- **Aventus Avyukta:** reconcile Mahim vs Matunga West classification from certificate/plot, obtain full sanctioned unit/carpet schedule, developer-side current stock/price and authorized media.
+- **One Marine Drive:** retrieve and review the official MahaRERA certificate/project page and annexures; confirm exact address, residential unit type, areas, free-sale allocations, dated pricing and project material.
+- **Palm Central Frond D:** validate DLD/Mashrooi registered project/phase reference, current allocated units, dated cost sheet, unit areas and authorized media.
+- **Bay Estate:** verify DLD/Mashrooi project reference, phase inventory and costs, plot/home sizes and official completion details.
+- **Palm Springs by Nakheel:** await the next official release, its unit allocation, price list, size schedule and DLD phase record. The initial 977-home tranche remains sold out.
+
