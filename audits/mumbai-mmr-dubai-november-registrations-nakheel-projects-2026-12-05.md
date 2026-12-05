@@ -488,3 +488,15 @@ This was selected as a high-priority conversion candidate because its private re
 - Result: **not cleared for publication**. The next missing items are the phase-specific registered carpet schedule, numbered current promoter allocation, signed dated cost sheet, official possession basis, exact map pin and licensed non-AI project media.
 
 This candidate review did not alter the database, any inventory status, published listing, site or deployment.
+
+
+### Publication conversion check — Haware One & Only Crown, Bandra East (5 Dec 2026)
+
+This existing private Mumbai record was re-opened because December launch coverage says bookings are open. No new project row was created.
+
+- MahaRERA-derived registration certificate record confirms **PR1180002602298**, promoter Haware Housing, registered 14 Oct 2026, registered plot reference CTS 607 (Part), Building 34 (Part), and RERA completion 31 Dec 2031. The record's coordinates are parcel-level, not a verified building entrance. (Deedo registration-certificate index: https://deedo.in/mumbai-suburban/bandra-kurla/one-only-crown-by-haware-properties/)
+- December 3 reporting describes bookings open and a 2/3 BHK product, but it carries two materially different pricing presentations: base/starting figures from ₹2.61 Cr (2 BHK) and ₹3.60 Cr (3 BHK), versus an all-inclusive range of ₹3.11–4.50 Cr. A second partner source gives 2 BHK 685–704 sq.ft. and 3 BHK 947–975 sq.ft., while another marketing site for the same RERA number shows different area ranges (714–740 and 947–1,054 sq.ft.). These ranges cannot be treated as a single verified current unit schedule.
+- The official Haware domain could not be fetched in this pass. The brochure PDF found on a third-party CDN was not accepted as a first-party source or media licence; its image pages are labelled “Artist's impression”. Third-party pages include contradictory launch claims and one misidentifies the project RERA/promoter.
+- Result: **still not publishable**. Required before release: official Haware-issued, dated cost sheet; unit-number-level promoter allocation and current availability; MahaRERA-approved carpet area / sanctioned plans resolving the area discrepancy; exact entrance pin; and explicit rights clearance for non-AI project photography or renders.
+
+No price or carpet values were written to the database, no inventory was activated, no third-party images were copied, and no listing was published. The candidate remains private and unverified.
