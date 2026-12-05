@@ -434,3 +434,44 @@ A fresh live browser check was performed after staging these records. No deploym
 ## Outstanding release gates
 
 No record in this intake is cleared for public publication. For each project, obtain a dated promoter-issued and legally attributable sale allocation, exact numbered sale units, carpet/usable area, complete current cost sheet, approved possession/completion basis and proof that project imagery can be used by Way2Paisa. Resolve the unit-count conflicts for Adityaraj Celeste, Vertis Skye and The St. Regis Residences, and the Dubai DLD status/completion discrepancies for Lyra and The St. Regis, before changing any public-facing project claims.
+
+
+## Publication-first audit — 5 December 2026
+
+Following the instruction to prioritize public listings over adding more private research records, the existing private catalogue was audited for projects that could be promoted without guessing or weakening the publication rules.
+
+### Database release-gate result
+
+A fresh Supabase query returned:
+
+| Measure | Count |
+| --- | ---: |
+| Published / active projects | **683** |
+| Private projects | **1,284** |
+| Private projects with any active inventory row | **0** |
+| Private projects with approved/licensed active project media | **1** |
+| Private projects having both active inventory and approved/licensed media | **0** |
+
+The single private record with approved media is **Prestige Ocean Towers - North** (MahaRERA P51900053993), which is explicitly quarantined as a duplicate tower alias of the canonical Prestige Ocean Towers project. It has zero active inventory rows and must not be published as a separate project. Therefore, no private record currently satisfies even the two core operational gates of a current inventory snapshot and approved media.
+
+This is not a reason to flip an `active` flag. Doing so would create public project pages without confirmed saleable inventory and could expose an alias/duplicate or stale pricing. No private record was activated and no live project, price or inventory was changed.
+
+### Existing private candidates rechecked
+
+- **Godrej Reserve — Wing 2** (MahaRERA P51800079457): Godrej's official landing page confirms 3 and 4 BHK homes and project amenities, but does not publish a dated Wing-2-specific cost sheet or bookable unit allocation. Its marketing page also carries a “Marketed By Digitheist” footer. The broader project's 3/4 BHK marketing claims are not treated as Wing-2 current inventory.
+- **Sayba Royal** (MahaRERA P51800078687): Sayba Group's official page confirms Nehru Nagar, Kurla East, 1 and 2 BHK and the RERA number. It also claims OC received, while the project record is marked under construction; that status conflict needs certificate/OC verification. The page does not expose carpet-area schedule, current unit allocation or dated prices.
+- **Advent Deepak** (MahaRERA P51800054861): Advent Developers' official page confirms Malad West, G+22 and 1.5/2/3 BHK. It does not expose a current price list or exact saleable-unit allocation. Earlier official-vs-secondary configuration discrepancies remain unresolved.
+- **Hiranandani Bluecrest** (MahaRERA PR1180002602042): House of Hiranandani's official Mumbai page confirms 2/3 BHK, Borivali West and under-construction status. Current promoter stock, exact carpet schedule, cost sheet and media reuse permission are not stated on that page.
+
+These checks improve the shortlist but do not clear any of the four for public publication.
+
+### Next publication priority
+
+The next work should be a conversion pass on already-staged Mumbai/MMR projects—not another batch of identity-only entries. The order is:
+1. Obtain or locate a dated first-party saleable-unit schedule and full cost sheet for a specific registered phase/tower.
+2. Verify carpet area and current availability against the same phase and dated source.
+3. Clear project images for Way2Paisa reuse or use assets for which explicit reuse permission is documented.
+4. Complete the overview, amenities, developer identity, address/map and source timestamps.
+5. Only then set `verified=true` and `active=true`, and verify the live detail page, catalogue count and sitemap.
+
+No developer emails, enquiries, contact forms, deployment or hosting changes were made. The public catalogue remains at **683 project URLs** until a project clears all release gates.
