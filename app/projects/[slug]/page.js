@@ -246,7 +246,23 @@ function areaValues(x,category){const kind=String(category||'');const first=kind
 function inventoryAreaRange(items,p){const vals=(items||[]).filter(x=>String(x.availability||'').toLowerCase()!=='sold out').flatMap(x=>areaValues(x,p.category).map(Number)).filter(n=>Number.isFinite(n)&&n>0);if(vals.length){const lo=Math.min(...vals),hi=Math.max(...vals);return lo===hi?`${lo.toLocaleString('en-IN')} sq.ft.`:`${lo.toLocaleString('en-IN')} – ${hi.toLocaleString('en-IN')} sq.ft.`}return areaRange(p)}
 function formatPrice(v){if(v===null||v===undefined||v==='')return'Price on request';const n=Number(v);if(!Number.isFinite(n)||n<=0)return'Price on request';const crores=n>=100000?n/10000000:n;if(crores<1){const lakhs=crores*100;return `₹${lakhs.toLocaleString('en-IN',{minimumFractionDigits:Number.isInteger(lakhs)?0:2,maximumFractionDigits:2})} Lakh`}return `₹${crores.toLocaleString('en-IN',{minimumFractionDigits:Number.isInteger(crores)?0:2,maximumFractionDigits:2})} Cr`};function formatStartingPrice(v){const base=formatPrice(v);return base==='Price on request'?base:`${base}+`};function formatDubaiStartingPrice(v){const n=Number(v);return Number.isFinite(n)&&n>0?`${new Intl.NumberFormat('en-AE',{style:'currency',currency:'AED',maximumFractionDigits:0}).format(n)}+`:'Price on request'};function priceRange(x){const a=formatPrice(x.price);return x.price_max&&Number(x.price_max)!==Number(x.price)?`${a} – ${formatPrice(x.price_max)}`:a}function area(x,category){const [first,last]=areaValues(x,category).map(Number);if(!Number.isFinite(first)||first<=0)return'On request';const size=(Number.isFinite(last)&&last>first)?`${first.toLocaleString('en-IN')}–${last.toLocaleString('en-IN')} sq.ft.`:`${first.toLocaleString('en-IN')} sq.ft.`;if(category==='plot')return size;if(category==='villa'){const isBuiltUp=Number(x.built_up_area_sqft)>0;const label=isBuiltUp?'Built-up':'Area';const plot=Number(x.plot_area_sqft);const plotSuffix=Number.isFinite(plot)&&plot>0&&(isBuiltUp||plot!==first)?` · Plot ${plot.toLocaleString('en-IN')} sq.ft.`:'';return `${label} ${size}${plotSuffix}`}return size}function areaRange(p){if(!p.min_carpet_sqft)return'On request';return p.max_carpet_sqft&&Number(p.max_carpet_sqft)!==Number(p.min_carpet_sqft)?`${p.min_carpet_sqft}–${p.max_carpet_sqft} sq.ft.`:`${p.min_carpet_sqft} sq.ft.`}
 
-function cleanConfiguration(value){const raw=String(value||'').split(/[;|]/)[0].trim();if(!raw)return'';const items=[];if(/\bstudio\b/i.test(raw))items.push('Studio');const grouped=raw.match(/((?:\d+(?:\.\d+)?\s*(?:,|&|and|to|-)\s*)+\d+(?:\.\d+)?)\s*(?:bhk|br|bed(?:room)?s?)/i);if(grouped){(grouped[1].match(/\d+(?:\.\d+)?/g)||[]).forEach(number=>items.push(number+' BHK'))}else{[...raw.matchAll(/\d+(?:\.\d+)?\s*(?:bhk|br|bed(?:room)?s?)/gi)].forEach(match=>items.push(match[0].replace(/\s*(?:br|bed(?:room)?s?)$/i,' BHK').replace(/\s+/g,' ').trim()))}return[...new Set(items)].join(' | ')}
+function cleanConfiguration(value){
+ const raw=String(value||'').trim();
+ if(!raw)return'';
+ const items=[];
+ for(const segment of raw.split(/[;|]/).map(part=>part.trim()).filter(Boolean)){
+  if(/\bstudio\b/i.test(segment))items.push('Studio');
+  const grouped=segment.match(/((?:\d+(?:\.\d+)?\s*(?:,|&|and|to|-)\s*)+\d+(?:\.\d+)?)\s*(?:bhk|br|bed(?:room)?s?)/i);
+  if(grouped){
+   (grouped[1].match(/\d+(?:\.\d+)?/g)||[]).forEach(number=>items.push(number+' BHK'));
+   continue;
+  }
+  [...segment.matchAll(/\d+(?:\.\d+)?\s*(?:bhk|br|bed(?:room)?s?)/gi)].forEach(match=>{
+   items.push(match[0].replace(/\s*(?:br|bed(?:room)?s?)$/i,' BHK').replace(/\s+/g,' ').trim());
+  });
+ }
+ return [...new Set(items)].join(' | ');
+}
 // The customer page displays standard configuration ranges, not an internal
 // quote-by-quote unit dump. Preserve every source row in the database.
 function publicInventoryRows(items, project) {
